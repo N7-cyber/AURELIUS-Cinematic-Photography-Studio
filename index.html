@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURELIUS | Cinematic Photography Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="preloader-brand">AURELIUS</div>
+        <div class="loading-bar"></div>
+    </div>
+
+    <nav id="navbar">
+        <div class="logo">Aurelius.</div>
+        <div class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#story">About</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#featured">Projects</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-controls">
+            <button class="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                <i class="ph ph-moon"></i>
+            </button>
+            <button class="mobile-toggle" aria-label="Toggle Mobile Menu">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <header id="hero">
+        <div class="hero-slideshow">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1920&auto=format&fit=crop')"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1500462918059-b1a0cb512f1d?q=80&w=1920&auto=format&fit=crop')"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=1920&auto=format&fit=crop')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal active">
+            <h1>Capturing Light</h1>
+            <p>Timeless cinematic photography for visionaries.</p>
+            <div style="display: flex; gap: 20px; justify-content: center;">
+                <a href="#portfolio" class="btn btn-solid">View Portfolio</a>
+                <a href="#contact" class="btn">Book a Session</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="story">
+        <div class="story-img-wrapper reveal reveal-left">
+            <img src="https://th.bing.com/th/id/OIP.y5nB9dNF27w6CvHMgPfjEAHaFB?w=214&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Photographer in action" class="story-img parallax" data-speed="0.15">
+        </div>
+        <div class="story-text reveal reveal-right">
+            <h2 class="section-title">The Art of Seeing</h2>
+            <p>"Photography is not just about capturing light; it's about capturing the feeling of the moment."</p>
+            <p style="color: var(--text-main); font-family: var(--font-body); font-style: normal; margin-bottom: 30px;">
+                Berbasis di jantung kota kreatif, studio Aurelius didedikasikan untuk menceritakan kisah melalui lensa sinematik. Kami percaya bahwa setiap wajah memiliki narasi, setiap pemandangan memiliki jiwa, dan setiap momen layak diabadikan sebagai karya seni yang tak lekang oleh waktu.
+            </p>
+            <a href="#contact" class="btn">Read My Journey</a>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <div class="text-center reveal">
+            <h2 class="section-title">Selected Works</h2>
+            <p class="section-subtitle">Explore the Gallery</p>
+        </div>
+
+        <div class="gallery-filters reveal">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="wedding">Wedding</button>
+            <button class="filter-btn" data-filter="portrait">Portrait</button>
+            <button class="filter-btn" data-filter="fashion">Fashion</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+        </div>
+
+        <div class="gallery-grid reveal">
+            <div class="gallery-item" data-category="portrait">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop" alt="Portrait" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Gaze</h3>
+                    <span>Portrait</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="wedding">
+                <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=800&auto=format&fit=crop" alt="Wedding" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Eternity</h3>
+                    <span>Wedding</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="fashion">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=800&auto=format&fit=crop" alt="Fashion" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Vogue</h3>
+                    <span>Fashion</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=600&auto=format&fit=crop" alt="Nature" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Whispers</h3>
+                    <span>Nature</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="portrait">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=600&auto=format&fit=crop" alt="Portrait" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Shadows</h3>
+                    <span>Portrait</span>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="fashion">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=800&auto=format&fit=crop" alt="Fashion" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Avant-Garde</h3>
+                    <span>Fashion</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="featured">
+        <div class="text-center reveal">
+            <h2 class="section-title">Editorial Stories</h2>
+            <p class="section-subtitle">Behind The Lens</p>
+        </div>
+
+        <div class="project-row reveal">
+            <div class="project-img">
+                <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1200&auto=format&fit=crop" alt="Project 1">
+            </div>
+            <div class="project-info">
+                <span class="location">Paris, France</span>
+                <h3>Midnight in Montmartre</h3>
+                <p>Sebuah editorial eksklusif yang menangkap esensi romantisme nokturnal. Bermain dengan cahaya redup dan arsitektur klasik untuk menciptakan visual yang puitis dan mendalam.</p>
+                <br>
+                <a href="#" class="btn">View Full Project</a>
+            </div>
+        </div>
+
+        <div class="project-row reveal">
+            <div class="project-img">
+                <img src="https://th.bing.com/th/id/OIP.hHz9w9YDYDzUBj1aM-eZmgHaEK?w=324&h=182&c=7&r=0&o=7&pid=1.7&rm=3" alt="Project 2">
+            </div>
+            <div class="project-info">
+                <span class="location">Iceland</span>
+                <h3>The Silent North</h3>
+                <p>Ekspedisi ke ujung dunia untuk mendokumentasikan alam dalam kondisi paling murni dan brutal. Fotografi lanskap dengan pendekatan dramatis menggunakan tone dingin yang sinematik.</p>
+                <br>
+                <a href="#" class="btn">View Full Project</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="text-center reveal">
+            <h2 class="section-title">Expertise</h2>
+            <p class="section-subtitle">What We Offer</p>
+        </div>
+        <div class="services-grid reveal">
+            <div class="service-card">
+                <i class="ph ph-camera service-icon"></i>
+                <h3>Portraiture</h3>
+                <p>Menangkap esensi kepribadian melalui pencahayaan dramatis dan arahan gaya editorial.</p>
+            </div>
+            <div class="service-card">
+                <i class="ph ph-film-strip service-icon"></i>
+                <h3>Cinematic Wedding</h3>
+                <p>Dokumentasi hari bahagia Anda dengan gaya layaknya film layar lebar yang emosional.</p>
+            </div>
+            <div class="service-card">
+                <i class="ph ph-bag service-icon"></i>
+                <h3>Commercial</h3>
+                <p>Fotografi produk dan kampanye merek dengan standar estetika internasional tinggi.</p>
+            </div>
+            <div class="service-card">
+                <i class="ph ph-mountains service-icon"></i>
+                <h3>Editorial & Travel</h3>
+                <p>Cerita visual dari berbagai belahan dunia untuk majalah dan publikasi premium.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="before-after">
+        <div class="text-center reveal">
+            <h2 class="section-title">The Magic</h2>
+            <p class="section-subtitle">Color Grading Process</p>
+        </div>
+        <div class="ba-container reveal">
+            <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=1000&auto=format&fit=crop" alt="Before Editing" class="ba-img ba-before-filter">
+            <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=1000&auto=format&fit=crop" alt="After Editing" class="ba-img ba-after" id="ba-after-img">
+            <input type="range" min="0" max="100" value="50" class="ba-slider" id="ba-slider">
+            <div class="ba-line" id="ba-line">
+                <div class="ba-button"><i class="ph ph-caret-left"></i><i class="ph ph-caret-right"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="text-center reveal">
+            <h2 class="section-title">Client Stories</h2>
+            <p class="section-subtitle">Words of Praise</p>
+        </div>
+        <div class="testimonial-slider reveal">
+            <div class="testi-wrapper" id="testi-wrapper">
+                <div class="testi-slide">
+                    <p class="testi-text">"Aurelius doesn't just take photos; they create art. Our wedding album looks like stills from an Oscar-winning movie. Breathtaking."</p>
+                    <div class="testi-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=150&auto=format&fit=crop" alt="Sarah J.">
+                        <h4>Sarah & James</h4>
+                    </div>
+                </div>
+                <div class="testi-slide">
+                    <p class="testi-text">"The level of professionalism and the cinematic eye for detail is unmatched. They elevated our brand campaign entirely."</p>
+                    <div class="testi-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop" alt="Michael T.">
+                        <h4>Michael T. / Creative Dir.</h4>
+                    </div>
+                </div>
+                <div class="testi-slide">
+                    <p class="testi-text">"Sesi portrait yang paling nyaman yang pernah saya jalani. Hasilnya sangat dramatis, menonjolkan karakter yang bahkan saya tidak tahu saya miliki."</p>
+                    <div class="testi-author">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150&auto=format&fit=crop" alt="Elena R.">
+                        <h4>Elena R.</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-controls" id="testi-controls">
+                <div class="dot active" data-index="0"></div>
+                <div class="dot" data-index="1"></div>
+                <div class="dot" data-index="2"></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="marquee-section">
+        <div class="marquee-container">
+            <div class="marquee-text">
+                CAPTURING MOMENTS BEYOND IMAGINATION • TURNING LIGHT INTO TIMELESS MEMORIES • EVERY PHOTO TELLS A STORY • 
+                CAPTURING MOMENTS BEYOND IMAGINATION • TURNING LIGHT INTO TIMELESS MEMORIES • EVERY PHOTO TELLS A STORY •
+            </div>
+        </div>
+    </div>
+
+    <section id="contact">
+        <div class="contact-info reveal reveal-left">
+            <h3>Let's Capture Your Story</h3>
+            <p>Terbuka untuk komisi, kolaborasi proyek, dan editorial di seluruh dunia. Hubungi studio kami untuk mendiskusikan visi visual Anda.</p>
+            <ul class="contact-details">
+                <li><i class="ph ph-envelope-simple"></i> studio@aurelius-cinema.com</li>
+                <li><i class="ph ph-whatsapp-logo"></i> +62 812 3456 7890</li>
+                <li><i class="ph ph-map-pin"></i> Art District, Sudirman, Jakarta Selatan</li>
+            </ul>
+        </div>
+        <div class="contact-form reveal reveal-right">
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <select style="width: 100%; padding: 15px; background: transparent; border: none; border-bottom: 1px solid var(--border-color); color: var(--text-muted); font-family: var(--font-body); outline: none;">
+                    <option value="" disabled selected>Select Service</option>
+                    <option value="wedding">Wedding / Engagement</option>
+                    <option value="portrait">Portrait Session</option>
+                    <option value="commercial">Commercial / Brand</option>
+                </select>
+                <textarea id="message" placeholder="Tell me about your project..." required></textarea>
+                <button type="submit" class="btn btn-solid" style="align-self: flex-start; margin-top: 10px;">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="logo" style="margin-bottom: 20px;">AURELIUS.</div>
+        <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#" aria-label="Behance"><i class="ph ph-behance-logo"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="ph ph-pinterest-logo"></i></a>
+        </div>
+        <p class="copyright">&copy; <span id="year"></span> Aurelius Cinematic Studio. All rights reserved.</p>
+    </footer>
+
+    <div id="lightbox">
+        <i class="ph ph-x close-lightbox" id="close-lightbox"></i>
+        <img src="" alt="Fullscreen Image" id="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
